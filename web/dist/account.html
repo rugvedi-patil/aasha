@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'">
+<title>Account · Aasha</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="account.js"></script>
+</head>
+<body>
+<header><a class="brand" href="index.html">Aasha</a><nav><a href="dashboard.html">Dashboard</a></nav></header>
+<main>
+<h1>Aasha account</h1>
+<p id="account-status" role="status">Checking your session…</p>
+<section class="scenario" id="signed-in" hidden>
+<a class="action" href="buddy-mode.html">Open Buddy SOS</a>
+<button type="button" id="logout">Sign out</button>
+</section>
+<form class="scenario" id="account-form" hidden>
+<h2 id="account-heading">Sign in</h2>
+<label for="phone">Phone number with country code</label>
+<input id="phone" type="tel" autocomplete="username" placeholder="+91 …" maxlength="32" required>
+<label for="password">Password</label>
+<input id="password" type="password" autocomplete="current-password" minlength="12" maxlength="128" required>
+<p>Use at least 12 characters. Your phone number is your sign-in ID. No verification text is sent.</p>
+<button class="action" id="account-submit" type="submit">Sign in</button>
+<button id="account-toggle" type="button">Create an account</button>
+</form>
+</main>
+</body>
+</html>

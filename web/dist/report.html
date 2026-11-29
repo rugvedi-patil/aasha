@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Report harassment · Aasha</title><link rel="stylesheet" href="style.css"><script defer src="tools.js"></script><script defer src="incident-vault.js"></script></head>
+<body><header><a class="brand" href="index.html">Aasha</a><nav><a href="dashboard.html">Dashboard</a><span>Digital safety tools</span></nav></header>
+<main><h1>Incident documentation</h1><p>Prepare a note and download it to your device.</p><section class="scenario">
+<form id="incident-form"><label for="incident-date">Incident date (optional)</label><input id="incident-date" type="date">
+<label for="incident-description">What happened?</label><textarea id="incident-description" rows="6" maxlength="5000" required></textarea>
+<button class="action">Download note</button><button type="button" id="encrypt-note" class="action">Encrypt and download</button><label for="note-passphrase">Encryption passphrase</label><input id="note-passphrase" type="password" minlength="12" maxlength="256" autocomplete="new-password"><p>Choose a unique passphrase of at least 12 characters. You’ll need it to reopen the file.</p></form><p id="incident-status" role="status"></p>
+<p>Your note stays on your device. Use the appropriate reporting channel if you decide to submit it.</p></section>
+<section class="scenario"><h2>Open an encrypted note</h2><form id="open-note-form">
+<label for="note-file">Encrypted Aasha note</label><input type="file" id="note-file" accept=".json,application/json" required>
+<label for="open-passphrase">Passphrase</label><input id="open-passphrase" type="password" maxlength="256" autocomplete="off" required>
+<button type="submit" class="action">Decrypt on this device</button></form>
+<pre id="open-note-output" aria-live="polite"></pre></section>
+<section class="scenario"><h2>Report cybercrime in India</h2><p>Review your evidence, then choose the relevant reporting option on the official portal.</p>
+<a href="https://cybercrime.gov.in/" rel="noreferrer">Open National Cyber Crime Reporting Portal</a></section></main></body></html>

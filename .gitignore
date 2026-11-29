@@ -1,0 +1,7 @@
+*.sqlite*
+.gradle/
+.idea/
+local.properties
+build/
+.DS_Store
+.env*

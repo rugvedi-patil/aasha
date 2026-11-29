@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; connect-src https://dns.google https://rdap.verisign.com; base-uri 'none'; form-action 'none'">
+<title>Link analyzer · Aasha</title><link rel="stylesheet" href="style.css"><script defer src="tools.js"></script><script defer src="osint.js"></script></head>
+<body><header><a class="brand" href="index.html">Aasha</a><nav><a href="dashboard.html">Dashboard</a><span>Digital safety tools</span></nav></header>
+<main><h1>Link analyzer</h1><p>Inspect a copied link without visiting it. Add the URL shown in the message if you want to compare hosts.</p>
+<section class="scenario"><form id="link-form">
+<label for="destination">Copied link destination</label><input id="destination" type="text" inputmode="url" required maxlength="4096" placeholder="https://example.com/path">
+<label for="displayed">Displayed URL (optional)</label><input id="displayed" type="text" inputmode="url" maxlength="4096">
+<button class="action">Analyze link</button></form><section id="link-result" aria-live="polite"></section>
+<div id="dns-panel" hidden>
+<button id="lookup-dns" type="button" class="action">Look up DNS records</button>
+<p>Queries Google Public DNS with the hostname only.</p>
+<div id="dns-result" aria-live="polite"></div>
+</div><hr><form id="rdap-form">
+<label for="rdap-domain">Registration lookup (.com or .net domain)</label>
+<input id="rdap-domain" type="text" maxlength="253" required placeholder="example.com">
+<button class="action">Look up registration</button></form>
+<div id="rdap-result" aria-live="polite"></div>
+<p>Only the domain is sent to the registry. Registration details alone cannot establish whether a link is trustworthy.</p>
+</section></main></body></html>

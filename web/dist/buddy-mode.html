@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Buddy mode · Aasha</title><link rel="stylesheet" href="style.css"><script defer src="sos.js"></script></head>
+<body><header><a class="brand" href="index.html">Aasha</a><nav><a href="account.html">Account</a><a href="dashboard.html">Dashboard</a><span>Digital safety tools</span></nav></header>
+<main class="sos-page">
+<h1>Buddy SOS</h1>
+<p id="contact-summary">Set up your emergency contacts.</p>
+<section class="scenario sos-controls">
+<button class="action sos-action" id="send-sos" type="button" disabled>Send SOS</button>
+<p>Gets your current location and opens Messages. Review the draft, then tap Send in Messages.</p>
+<p id="sos-status" role="status"></p>
+<div id="sos-result" hidden>
+<label for="sos-draft">SOS message</label>
+<textarea id="sos-draft" rows="4" readonly></textarea>
+<button type="button" id="copy-sos">Copy message</button>
+<a id="retry-sos">Open Messages again</a>
+<details><summary>Open individual contacts</summary><ul id="sos-recipients"></ul></details>
+</div>
+</section>
+<details class="scenario" id="sos-settings">
+<summary>Manage emergency contacts</summary>
+<form id="sos-form">
+<label for="sos-contacts">Phone numbers with country code, one per line</label>
+<textarea id="sos-contacts" rows="3" maxlength="160" placeholder="+91 …"></textarea>
+<p>Save up to five numbers on this device. To remove a contact, delete its line and save. A group message may show recipients each other’s numbers.</p>
+<button type="submit" class="action">Save contacts</button>
+</form>
+<p id="contact-status" role="status"></p>
+</details>
+</main></body></html>

@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; connect-src https://haveibeenpwned.com; base-uri 'none'; form-action 'none'">
+<title>Breach check · Aasha</title><link rel="stylesheet" href="style.css"><script defer src="osint.js"></script></head>
+<body><header><a class="brand" href="index.html">Aasha</a><nav><a href="dashboard.html">Dashboard</a><span>Digital safety tools</span></nav></header>
+<main><h1>Website breach history</h1>
+<p>Search Have I Been Pwned’s public catalog for verified incidents associated with a website domain.</p>
+<section class="scenario"><form id="breach-form"><label for="breach-domain">Website domain</label>
+<input id="breach-domain" type="text" maxlength="253" required placeholder="adobe.com">
+<button class="action">Search breach catalog</button></form>
+<div id="breach-result" aria-live="polite"></div>
+<p>Only the domain is sent. An empty result means the catalog returned no verified entries for the exact domain searched.</p>
+<p>Checking your own email? <a href="https://haveibeenpwned.com/" target="_blank" rel="noopener noreferrer">Open Have I Been Pwned’s account checker</a>.</p>
+</section></main></body></html>
